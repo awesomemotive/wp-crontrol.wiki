@@ -2,7 +2,7 @@ If you're seeing the **PHP default timezone is not set to UTC** error message in
 
 WP Crontrol highlights this problem because it can cause issues relating to cron events, for example missed cron events, scheduled posts being published at the wrong time, or an incorrect time being set for events that you manage through WP Crontrol, WP-CLI, or any other cron event management tool. WordPress itself highlights this problem on the Site Health screen that can be found under the Tools menu, although this screen doesn't currently provide much information.
 
-This value should not be changed from UTC even when your site is operating with a different timezone on the General Settings screen. Doing so can cause bugs where the GMT offset gets doubled up in time calculations.
+This value should not be changed from UTC even when your site is operating with a different timezone on the General Settings screen. Doing so can cause bugs where the UTC offset gets doubled up in time calculations.
 
 ## What's the cause?
 
