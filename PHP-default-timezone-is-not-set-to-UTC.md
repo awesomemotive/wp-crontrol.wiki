@@ -1,8 +1,8 @@
-If you're seeing the **PHP default timezone is not set to UTC** error message in WP Crontrol it means the timezone that PHP uses on your server has been changed from UTC to something else. This is a misconfiguration.
+If you're seeing the **PHP default timezone is not set to UTC** error message it means the timezone that PHP uses on your server has been changed from UTC to something else. This is a misconfiguration.
 
 ## Why is this a problem?
 
-The default timezone used by PHP should not be changed even when your site is using a non-UTC timezone on the General Settings screen. Doing so can cause bugs where timezone offset calculations get unexpectedly doubled or not accounted for.
+The default timezone used by PHP should not be changed even when your site is using a non-UTC timezone on the General Settings screen. Doing so can cause timezone offset calculations to be doubled up or cancelled out.
 
 WP Crontrol highlights this problem because it can cause:
 
@@ -14,11 +14,11 @@ This is _not_ a problem specific to WP Crontrol, and its effects are not confine
 
 ## What's the cause?
 
-Almost certainly the cause is some code on your site in a plugin, a theme, or in `wp-config.php` which is calling the `date_default_timezone_set` function with a timezone value other than UTC.
+Almost certainly the cause is some code in a plugin, a theme, or in `wp-config.php` which is calling the `date_default_timezone_set` function with a timezone value other than UTC.
 
 ## How do I fix it?
 
-In order to fix this problem you'll need to identify where the call to `date_default_timezone_set` is and remove it, after determining what other functionality on your site might be relying on its value. How you do that depends entirely on your site and is outside the scope of this help page.
+You'll need to identify where the call to `date_default_timezone_set` is and remove it, after determining what other functionality on your site might be relying on its value. How you do that depends _entirely_ on your site and is outside the scope of this help page.
 
 ## Further reading
 
