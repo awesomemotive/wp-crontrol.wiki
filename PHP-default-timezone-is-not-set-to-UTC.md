@@ -10,9 +10,7 @@ WP Crontrol highlights this problem because it can cause:
 * Scheduled posts to be published at the wrong time
 * Events that you edit to use the wrong timezone
 
-This is _not_ a problem specific to WP Crontrol. It will affect any tool which manages cron events in WordPress.
-
-This is also not a problem specific to cron events. WordPress itself highlights the problem on the Site Health screen under the Tools menu, although this screen doesn't currently provide much information.
+This is _not_ a problem specific to WP Crontrol, and its effects are not confined to cron events. WordPress itself highlights this problem on the Tools -> Site Health screen, although this screen doesn't currently provide much information.
 
 ## What's the cause?
 
