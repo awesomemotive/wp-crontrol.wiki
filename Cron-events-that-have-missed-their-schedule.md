@@ -1,6 +1,6 @@
 There are many reasons why the WP-Cron events in WordPress may miss their schedule.
 
-* Low traffic websites won't trigger the event runner often enough
+* Low traffic websites may not trigger the event runner often enough
 * High traffic websites may suffer from sequential processing issues that block the event runner
 * Long-running events may temporarily block the event runner
 * A fatal error caused by a plugin or your theme may break the event runner completely
