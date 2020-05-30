@@ -3,18 +3,19 @@ There are many reasons why the WP-Cron events in WordPress may miss their schedu
 * Low traffic websites may not trigger the event runner often enough
 * High traffic websites may suffer from sequential processing issues that block the event runner
 * Long-running events may temporarily block the event runner
-* A fatal error caused by a plugin or your theme may break the event runner completely
-* BasicAuth, a firewall, or private websites may block the event runner completely
+* A fatal error caused by a plugin or theme may break the event runner completely
+* BasicAuth, a firewall, or other access restrictions may block the event runner completely
 
 ## How can I fix this?
 
-There's no one single solution to this problem. Your best bet is to **get in touch with your hosting provider** as they commonly have experience dealing with this problem. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
+There's no single solution to this problem. Your best bet is to **get in touch with your hosting provider** as they commonly have experience dealing with this problem. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
 
 Here are some links to articles with more information:
 
 * [SiteGround: How to replace WP-Cron with a real cron job](https://www.siteground.com/tutorials/wordpress/real-cron-job/)
 * [Pantheon: Configuring and optimizing the WP-Cron feature](https://pantheon.io/docs/wordpress-cron)
 * [WP Engine: WP-Cron and WordPress event scheduling](https://wpengine.co.uk/support/wp-cron-wordpress-scheduling/)
+* [Kinsta: How to Disable WP-Cron for Faster Performance](https://kinsta.com/knowledgebase/disable-wp-cron/)
 
 ## WP-Cron at scale
 
