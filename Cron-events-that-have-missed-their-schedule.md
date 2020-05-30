@@ -8,7 +8,7 @@ There are many reasons why the WP-Cron events in WordPress may miss their schedu
 
 ## How can I fix this?
 
-There's no one single solution to this problem. Your best bet is to **get in touch with your hosting provider** as they commonly have experience dealing with this problem, and they'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
+There's no one single solution to this problem. Your best bet is to **get in touch with your hosting provider** as they commonly have experience dealing with this problem. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
 
 Here are some links to articles with more information:
 
