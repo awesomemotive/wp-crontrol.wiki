@@ -18,7 +18,7 @@ Almost certainly the cause is some code in a plugin, a theme, or in `wp-config.p
 
 ## How do I fix it?
 
-You'll need to identify where the call to `date_default_timezone_set` is and remove it, after determining what other functionality on your site might be relying on its value. How you do that depends _entirely_ on your site and is outside the scope of this help page.
+You'll need to identify where the call to `date_default_timezone_set` is and remove it, after determining what other functionality on your site might be relying on its value. How you do that depends entirely on your site and is outside the scope of this help page.
 
 ## Further reading
 
