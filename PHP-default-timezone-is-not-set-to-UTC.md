@@ -1,4 +1,4 @@
-If you're seeing the **PHP default timezone is not set to UTC** error message it means the timezone that PHP uses on your server has been changed from UTC to something else. This is a misconfiguration.
+If you're seeing an error message saying **PHP default timezone is not set to UTC** it means the timezone that PHP uses on your server has been changed from UTC to something else. This is a misconfiguration.
 
 ## Why is this a problem?
 
