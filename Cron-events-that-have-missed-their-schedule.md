@@ -2,7 +2,7 @@ The WP-Cron system in WordPress is not a "real" cron system, which means events 
 
 The WP Crontrol plugin does not alter the way that WordPress core runs cron events.
 
-## Reasons WP-Cron events may miss their schedule
+## Reasons WP-Cron events can miss their schedule
 
 * Low traffic websites may not trigger the event runner often enough
 * High traffic websites may suffer from sequential processing issues that block the event runner
