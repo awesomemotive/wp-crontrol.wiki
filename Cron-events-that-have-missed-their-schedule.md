@@ -1,14 +1,19 @@
-There are many reasons why the WP-Cron events in WordPress may miss their schedule.
+The WP-Cron system in WordPress is not a "real" cron system, which means events may not run exactly according to their schedule because the system relies on regular traffic to the website in order to trigger scheduled events.
+
+The WP Crontrol plugin does not alter the way that WordPress core runs cron events.
+
+## Reasons WP-Cron events may miss their schedule
 
 * Low traffic websites may not trigger the event runner often enough
 * High traffic websites may suffer from sequential processing issues that block the event runner
 * Long-running events may temporarily block the event runner
 * A fatal error caused by a plugin or theme may break the event runner completely
 * BasicAuth, a firewall, or other access restrictions may block the event runner completely
+* The `DISABLE_WP_CRON` configuration constant is set but no alternative cron runner has been put in place
 
 ## How can I fix this?
 
-There's no single solution to this problem. Your best bet is to **get in touch with your hosting provider** as they commonly have experience dealing with this problem. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
+There's no single solution to this problem. Your best bet is to **get in touch with your web hosting provider** as they commonly have experience dealing with this problem. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
 
 Here are some links to articles with more information:
 
@@ -19,7 +24,7 @@ Here are some links to articles with more information:
 
 ## WP-Cron at scale
 
-If you need to process a large number of cron events, your events are long-running, you need parallel processing, or you require high reliability for your cron events, you should consider one or more of the following:
+If you need to process a large number of cron events, your events are long-running, you need parallel processing, or you require high reliability for your cron events, you should consider one of the following:
 
 * [Cavalcade: a horizontally-scalable WordPress jobs processing solution](https://humanmade.com/2017/05/29/cavalcade-scaling-wordpress-jobs/)
 * [Action Scheduler: WordPress job queue with background processing](https://actionscheduler.org/)
