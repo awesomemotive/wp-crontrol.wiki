@@ -16,7 +16,7 @@ The WP Crontrol plugin does not alter the way that WordPress core runs cron even
 
 There's no single solution to this problem. Your best approach is to:
 
-1. **Deactivate other plugins on your site one by one** to see if any of them are causing things to break.
+1. **Deactivate other plugins on your site one by one** to see if any of them are causing things to break. Start with ones that you've recently updated or recently installed.
 2. **Get in touch with your web hosting provider** as they commonly have experience dealing with problems with WP-Cron. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
 
 Here are some links to articles with more information:
