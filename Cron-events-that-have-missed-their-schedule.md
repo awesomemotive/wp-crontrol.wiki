@@ -10,6 +10,7 @@ The WP Crontrol plugin does not alter the way that WordPress core runs cron even
 * A fatal error caused by a plugin or theme may break the event runner completely
 * A plugin or theme may intentionally or unintentionally break the event runner
 * BasicAuth, a firewall, or other access restrictions may block the event runner completely
+* A problem with your web hosting or web server may break the event runner completely
 * The `DISABLE_WP_CRON` configuration constant is set but no alternative cron runner has been put in place
 
 ## How can I fix this?
