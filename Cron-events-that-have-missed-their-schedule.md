@@ -5,13 +5,13 @@ The WP Crontrol plugin does not alter the way that WordPress core runs cron even
 ## Reasons WP-Cron events can miss their schedule
 
 * Low traffic websites may not trigger the event runner often enough
-* High traffic websites may suffer from sequential processing issues that block the event runner
-* Long-running events may temporarily block the event runner
-* A fatal error caused by a plugin or theme may break the event runner completely
+* A fatal error caused by a plugin or theme may break the event runner
 * A plugin or theme may intentionally or unintentionally break the event runner
-* BasicAuth, a firewall, or other access restrictions may block the event runner completely
-* A problem with your web hosting or web server may break the event runner completely
+* BasicAuth, a firewall, or other access restrictions may block the event runner
+* A problem with your web hosting or web server may break the event runner
 * The `DISABLE_WP_CRON` configuration constant is set but no alternative cron runner has been put in place
+* Long-running events may temporarily block the event runner
+* High traffic websites may suffer from sequential processing issues that block the event runner
 
 ## How can I fix this?
 
@@ -20,7 +20,7 @@ There's no single solution to this problem. Your best approach is to:
 1. **Deactivate other plugins on your site one by one** to see if any of them are causing things to break. Start with ones that you've recently updated or recently installed.
 2. **Get in touch with your web hosting provider** as they commonly have experience dealing with problems with WP-Cron. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
 
-Here are some links to articles with more information:
+## Articles with more information
 
 * [SiteGround: How to replace WP-Cron with a real cron job](https://www.siteground.com/tutorials/wordpress/real-cron-job/)
 * [Pantheon: Configuring and optimizing the WP-Cron feature](https://pantheon.io/docs/wordpress-cron)
