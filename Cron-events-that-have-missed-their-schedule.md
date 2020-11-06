@@ -34,4 +34,4 @@ If you need to process a large number of cron events, your events are long-runni
 
 * [Cavalcade: a horizontally-scalable WordPress jobs processing solution](https://humanmade.com/2017/05/29/cavalcade-scaling-wordpress-jobs/)
 * [Action Scheduler: WordPress job queue with background processing](https://actionscheduler.org/)
-* [WP Background Processing](https://github.com/deliciousbrains/wp-background-processing)
+* [WP Background Processing](https://github.com/deliciousbrains/wp-background-processing) (untested)
