@@ -21,6 +21,14 @@ This means there is a network connectivity problem preventing your server from p
 
 This means there is a problem with the DNS configuration of your domain. The domain name is not pointing to a valid IP address, or your server does not have up to date DNS information.
 
+### cURL error 7: Failed to connect: Connection refused
+
+This is a bit of a mystery error. It could relate to your HTTPS configuration, or it could be access restriction problem (see below).
+
+### cURL error 35: sslv3 alert handshake failure
+
+This means there's a problem with your HTTPS configuration. Your server cannot securely connect to itself.
+
 ### Unexpected HTTP response code: 403
 
 This means an access control restriction such as BasicAuth, a firewall, or another `.htaccess` rule is preventing your server from accessing `wp-cron.php`.
