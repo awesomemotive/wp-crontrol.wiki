@@ -29,7 +29,7 @@ This means there is a network connectivity problem preventing your server from p
 
 This means there's a problem with your HTTPS configuration. Your server cannot securely connect to itself.
 
-### Unexpected HTTP response code: 403
+### Unexpected HTTP response code: 401 or 403
 
 This means an access control restriction such as BasicAuth, a firewall, or another `.htaccess` rule is preventing your server from accessing `wp-cron.php`.
 
