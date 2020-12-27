@@ -1,0 +1,21 @@
+If you're seeing an error message saying **there was a problem spawning a call to the WP-Cron system on your site**, this indicates that there could be a problem that is preventing cron events from running. If you can see cron events that have missed their schedule by more than a few minutes, this is almost certainly a problem you need to investigate.
+
+## What should I do?
+
+Firstly, **please do not open a support thread on the WP Crontrol plugin support forum** as nobody will be able to assist you there. There are better ways to get support for this problem.
+
+1. Reload the page a few times to determine if the error is persistent. If the error only appears once then it may have been a temporary network connectivity problem.
+2. If the error persists, make a note of the error message.
+3. If your website is hosted on a managed WordPress service, contact your web host and send them the error message. They are best positioned to assist you and they've probably seen the same problem before.
+4. If you're not using a managed WordPress hosting service, try searching for the error message using your favourite search engine.
+5. If you cannot diagnose the problem, post the error message in a new thread on the main wordpress.org support forums where hopefully a volunteer can assist you.
+
+## Common errors
+
+### cURL error 6: Could not resolve domain
+
+This means there is a problem with the DNS configuration of your domain. The domain name is not pointing to a valid IP address, or your server does not have up to date DNS information.
+
+### Unexpected HTTP response code: 404
+
+This means the `wp-cron.php` file in the root of your website has been deleted. Try reinstalling WordPress from the Dashboard -> Updates screen.
