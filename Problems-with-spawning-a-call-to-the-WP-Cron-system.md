@@ -6,9 +6,10 @@ Firstly, **please do not open a support thread on the WP Crontrol plugin support
 
 1. Reload the page a few times to determine if the error is persistent. If the error only appears once then it may have been a temporary network connectivity problem.
 2. If the error persists, make a note of the error message.
-3. If your website is hosted on a managed WordPress service, contact your web host and send them the error message. They are best positioned to assist you and they've probably seen the same problem before.
-4. If you're not using a managed WordPress hosting service, try searching for the error message using your favourite search engine.
-5. If you cannot diagnose the problem, post the error message in a new thread on the main wordpress.org support forums where hopefully a volunteer can assist you.
+3. Try deactivating the other plugins on your site one by one. It could be that one of them is causing a problem.
+4. If your website is hosted on a managed WordPress service, contact your web host and send them the error message. They are best positioned to assist you and they've probably seen the same problem before.
+5. If you're not using a managed WordPress hosting service, try searching for the error message using your favourite search engine.
+6. If you cannot diagnose the problem, post the error message in a new thread on the main wordpress.org support forums where hopefully a volunteer can assist you.
 
 ## Common errors
 
@@ -20,10 +21,14 @@ This means there is a network connectivity problem preventing your server from p
 
 This means there is a problem with the DNS configuration of your domain. The domain name is not pointing to a valid IP address, or your server does not have up to date DNS information.
 
-### Unexpected HTTP response code: 500
+### Unexpected HTTP response code: 403
 
-This means an error has occurred on your server which is preventing the cron spawner from running. Check your error logs.
+This means an access control restriction such as BasicAuth, a firewall, or another `.htaccess` rule is preventing your server from accessing `wp-cron.php`.
 
 ### Unexpected HTTP response code: 404
 
 This means the `wp-cron.php` file in the root of your website has been deleted. Try reinstalling WordPress from the Dashboard -> Updates screen.
+
+### Unexpected HTTP response code: 500
+
+This means an error has occurred on your server which is preventing the cron spawner from running. Check your error logs.
