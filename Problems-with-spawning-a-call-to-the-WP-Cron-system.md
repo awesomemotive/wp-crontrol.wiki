@@ -12,9 +12,17 @@ Firstly, **please do not open a support thread on the WP Crontrol plugin support
 
 ## Common errors
 
+### cURL error 28: Operation timed out after 3000 milliseconds with 0 bytes received
+
+This means there is a network connectivity problem preventing your server from performing "loopback" requests to itself.
+
 ### cURL error 6: Could not resolve domain
 
 This means there is a problem with the DNS configuration of your domain. The domain name is not pointing to a valid IP address, or your server does not have up to date DNS information.
+
+### Unexpected HTTP response code: 500
+
+This means an error has occurred on your server which is preventing the cron spawner from running. Check your error logs.
 
 ### Unexpected HTTP response code: 404
 
