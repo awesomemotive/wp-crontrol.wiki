@@ -23,6 +23,10 @@ There's no single solution to this problem. Your best approach is to:
 ## Articles with more information
 
 * [WordPress Handbook: Hooking WP-Cron Into the System Task Scheduler](https://developer.wordpress.org/plugins/cron/hooking-wp-cron-into-the-system-task-scheduler/)
+* [SpinupWP: Understanding WP-Cron](https://spinupwp.com/doc/understanding-wp-cron/)
+
+## Host-Specific Instructions
+
 * [SiteGround: How to replace WP-Cron with a real cron job](https://www.siteground.com/tutorials/wordpress/real-cron-job/)
 * [Pantheon: Configuring and optimizing the WP-Cron feature](https://pantheon.io/docs/wordpress-cron)
 * [WP Engine: WP-Cron and WordPress event scheduling](https://wpengine.co.uk/support/wp-cron-wordpress-scheduling/)
