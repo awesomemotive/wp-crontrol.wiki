@@ -18,7 +18,7 @@ The WP Crontrol plugin does _not_ alter the way that WordPress core runs cron ev
 There's no single solution to this problem. Your best approach is to:
 
 1. **Deactivate other plugins on your site one by one** to see if any of them are causing things to break. Start with ones that you've recently updated or recently installed.
-2. **Get in touch with your web hosting provider** as they commonly have experience dealing with problems with WP-Cron. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
+2. **Contact your web hosting provider** as they commonly have experience dealing with problems with WP-Cron. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
 
 ## Articles with more information
 
@@ -27,10 +27,10 @@ There's no single solution to this problem. Your best approach is to:
 
 ## Host-Specific Instructions
 
-* [SiteGround: How to replace WP-Cron with a real cron job](https://www.siteground.com/tutorials/wordpress/real-cron-job/)
-* [Pantheon: Configuring and optimizing the WP-Cron feature](https://pantheon.io/docs/wordpress-cron)
-* [WP Engine: WP-Cron and WordPress event scheduling](https://wpengine.co.uk/support/wp-cron-wordpress-scheduling/)
-* [Kinsta: How to Disable WP-Cron for Faster Performance](https://kinsta.com/knowledgebase/disable-wp-cron/)
+* [**SiteGround**: How to replace WP-Cron with a real cron job](https://www.siteground.com/tutorials/wordpress/real-cron-job/)
+* [**Pantheon**: Configuring and optimizing the WP-Cron feature](https://pantheon.io/docs/wordpress-cron)
+* [**WP Engine**: WP-Cron and WordPress event scheduling](https://wpengine.co.uk/support/wp-cron-wordpress-scheduling/)
+* [**Kinsta**: How to Disable WP-Cron for Faster Performance](https://kinsta.com/knowledgebase/disable-wp-cron/)
 
 ## WP-Cron at scale
 
