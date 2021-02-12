@@ -1,4 +1,4 @@
-If you're seeing an error message saying **This interval is less than the WP_CRON_LOCK_TIMEOUT constant ** it means the interval at which events with this schedule are _due_ to run is less than the interval at which WordPress core _actually_ runs events.
+If you're seeing an error message saying **This interval is less than the WP_CRON_LOCK_TIMEOUT constant** it means the interval at which events with this schedule are _due_ to run is less than the interval at which WordPress core _actually_ runs events.
 
 ## Why is this a problem?
 
