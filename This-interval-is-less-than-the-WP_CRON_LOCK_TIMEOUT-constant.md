@@ -4,7 +4,7 @@ If you're seeing an error message saying **This interval is less than the WP_CRO
 
 While WordPress core runs a cron event it prevents further events from running to avoid multiple processes accidentally running the same event twice. The maximum duration of this "lock" is set by the `WP_CRON_LOCK_TIMEOUT` constant which by default is set to 60 seconds.
 
-If an event takes longer than this duration to run, and other events are scheduled with an interval of less than this duration, then those other events will not run according to their schedule. They will run late.
+If an event takes longer than this duration to run, and events are scheduled with an interval of less than this duration, then those events will not run according to their schedule. They will run late.
 
 ## Do I need to fix this?
 
