@@ -4,6 +4,7 @@ Welcome to the WP Crontrol wiki.
 
 * [[Cron events that have missed their schedule]]
 * [[Problems with spawning a call to the WP Cron system]]
+* [[Problems adding or editing WP Cron events]]
 * [[PHP default timezone is not set to UTC]]
 * [[This interval is less than the WP_CRON_LOCK_TIMEOUT constant]]
 
