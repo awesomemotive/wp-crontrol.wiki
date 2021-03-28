@@ -15,11 +15,11 @@ Firstly, **please do not open a support thread or issue** as nobody will be able
 
 ### cURL error 6: Could not resolve domain
 
-This means there is a problem with the DNS configuration of your domain. The domain name is not pointing to a valid IP address, or your server does not have up to date DNS information.
+This means there is a problem with the DNS configuration of your domain or your server. The domain name is not pointing to a valid IP address, or your server does not have up to date DNS information.
 
 ### cURL error 7: Failed to connect: Connection refused
 
-This is a bit of a mystery error. It could relate to your HTTPS configuration, or it could be access restriction problem (see below).
+This is a bit of a mystery error. It could relate to your HTTPS configuration, or it could be an access restriction problem (see below).
 
 ### cURL error 28: Operation timed out after 3000 milliseconds with 0 bytes received
 
@@ -39,4 +39,4 @@ This means the `wp-cron.php` file in the root of your website has been deleted. 
 
 ### Unexpected HTTP response code: 500 or higher
 
-This means an error has occurred on your server which is preventing the cron spawner from running. Check your error logs.
+This means an error has occurred on your server which is preventing the cron spawner from running. Check the error logs on your server.
