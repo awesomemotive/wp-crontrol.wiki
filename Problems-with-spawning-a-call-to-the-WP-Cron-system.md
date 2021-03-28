@@ -2,7 +2,7 @@ If you're seeing an error message saying **there was a problem spawning a call t
 
 ## What should I do?
 
-Firstly, **please do not open a support thread on the WP Crontrol plugin support forum** as nobody will be able to assist you there. There are better ways to get support for this problem.
+Firstly, **please do not open a support thread or issue** as nobody will be able to assist you there. There are better ways to get support for this problem.
 
 1. Reload the page a few times to determine if the error is persistent. If the error only appears once then it may have been a temporary network connectivity problem.
 2. If the error persists, make a note of the error message.
