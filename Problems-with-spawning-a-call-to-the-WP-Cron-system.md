@@ -37,6 +37,6 @@ This means an access control restriction such as BasicAuth, a firewall, a securi
 
 This means the `wp-cron.php` file in the root of your website has been deleted. Try reinstalling WordPress from the Dashboard -> Updates screen.
 
-### Unexpected HTTP response code: 500
+### Unexpected HTTP response code: 500 or higher
 
 This means an error has occurred on your server which is preventing the cron spawner from running. Check your error logs.
