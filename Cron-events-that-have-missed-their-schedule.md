@@ -36,7 +36,8 @@ There's no single solution to this problem. Your best approach is to:
 
 If you need to process a large number of cron events, your events are long-running, you need parallel processing, or you require high reliability for your cron events, you should consider one of the following:
 
-* [Cavalcade](https://humanmade.com/2017/05/29/cavalcade-scaling-wordpress-jobs/)
+* [Cavalcade](https://github.com/humanmade/Cavalcade)
+* [Cron Control](https://github.com/Automattic/Cron-Control)
 * [Action Scheduler](https://actionscheduler.org/)
 
 ## Background processing
