@@ -36,7 +36,16 @@ There's no single solution to this problem. Your best approach is to:
 
 If you need to process a large number of cron events, your events are long-running, you need parallel processing, or you require high reliability for your cron events, you should consider one of the following:
 
-* [Cavalcade: a horizontally-scalable WordPress jobs processing solution](https://humanmade.com/2017/05/29/cavalcade-scaling-wordpress-jobs/)
-* [Action Scheduler: WordPress job queue with background processing](https://actionscheduler.org/)
-* [WP Background Processing](https://github.com/deliciousbrains/wp-background-processing) (untested)
-* [Kron](https://github.com/KroneMultimedia/plugin-kron) (untested)
+* [Cavalcade](https://humanmade.com/2017/05/29/cavalcade-scaling-wordpress-jobs/)
+* [Action Scheduler](https://actionscheduler.org/)
+* [Kron](https://github.com/KroneMultimedia/plugin-kron) 
+
+## Background processing
+
+If you're using WP-Cron events for background processing but need an alternative approach that doesn't use WP-Cron, try one of these libraries:
+
+* [Action Scheduler](https://actionscheduler.org/)
+* [WP Background Processing](https://github.com/deliciousbrains/wp-background-processing)
+* [TLC Transients](https://github.com/markjaquith/WP-TLC-Transients)
+* [Async Transients](https://github.com/10up/Async-Transients)
+* [DFM Transients](https://github.com/dfmedia/DFM-Transients)
