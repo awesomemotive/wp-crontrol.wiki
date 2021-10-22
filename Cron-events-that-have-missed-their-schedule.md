@@ -44,7 +44,6 @@ If you need to process a large number of cron events, your events are long-runni
 
 If you're using WP-Cron events for background processing but need an alternative approach that doesn't use WP-Cron, try one of these libraries:
 
-* [Action Scheduler](https://actionscheduler.org/)
 * [WP Background Processing](https://github.com/deliciousbrains/wp-background-processing)
 * [TLC Transients](https://github.com/markjaquith/WP-TLC-Transients)
 * [Async Transients](https://github.com/10up/Async-Transients)
