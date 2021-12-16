@@ -20,7 +20,7 @@ There's no single solution to this problem. Your best approach is to:
 1. Read the [Problems spawning a call to the WP-Cron system](https://github.com/johnbillion/wp-crontrol/wiki/Problems-with-spawning-a-call-to-the-WP-Cron-system) page.
 2. **Deactivate other plugins on your site one by one** to see if any of them are causing things to break. Start with ones that you've recently updated or recently installed.
 3. **Contact your web hosting provider** as they commonly have experience dealing with problems with WP-Cron. They'll often recommend setting up a server-level cron job to trigger the WP-Cron event runner.
-4. Read the sections below which list ways to **set up a server-level cron job** or **reliably run WP-Cron events at a large scale**.
+4. Read the sections below on how to **set up a server-level cron job** or **reliably run WP-Cron events at a large scale**.
 
 ## Articles with more information
 
