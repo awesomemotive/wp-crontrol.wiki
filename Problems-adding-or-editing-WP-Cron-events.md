@@ -1,6 +1,6 @@
 Unfortunately the WP-Cron system in WordPress isn't totally reliable when editing or adding new events, particularly on a site with many events so that one may be running right around the time you save your event, and on sites with a persistent object cache.
 
-The problem of edits and additions sometimes not being saved is not specific to WP Crontrol and affects any WP-Cron management plugin.
+This problem is not specific to WP Crontrol and affects any WP-Cron management plugin.
 
 If you add or edit a cron event and the changes aren't saved, there are a few things you can try to fix the issue.
 
