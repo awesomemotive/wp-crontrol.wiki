@@ -33,6 +33,10 @@ There's no single solution to this problem. Your best approach is to:
 * [**Pantheon**: Configuring and optimizing the WP-Cron feature](https://pantheon.io/docs/wordpress-cron)
 * [**WP Engine**: WP-Cron and WordPress event scheduling](https://wpengine.co.uk/support/wp-cron-wordpress-scheduling/)
 * [**Kinsta**: How to Disable WP-Cron for Faster Performance](https://kinsta.com/knowledgebase/disable-wp-cron/)
+* [**DreamHost**: Disabling WP-Cron to Improve Overall Site Performance](https://help.dreamhost.com/hc/en-us/articles/360048323291-Disabling-WP-CRON-to-Improve-Overall-Site-Performance)
+* [**Rocket.net**: How Do I Disable WP-Cron In WordPress?](https://rocket.net/blog/how-do-i-disable-wp-cron-in-wordpress/)
+* [**Altis**](https://www.altis-dxp.com/): No need to do anything, cron is handled by Cavalcade
+* [**WordPress.com VIP**](https://wpvip.com/): No need to do anything, cron is handled by Cron Control
 
 ## WP-Cron at scale
 
