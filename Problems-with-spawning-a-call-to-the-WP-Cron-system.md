@@ -8,7 +8,7 @@ Firstly, **please do not open a support thread on the WP Crontrol plugin forum**
 2. If the error persists, make a note of the error message. Common errors are listed below with more information about what they mean.
 3. Try deactivating the other plugins on your site one by one. It could be that one of them is causing a problem.
 4. If your website is hosted on a managed WordPress service, contact your web host and send them the error message. They are best positioned to assist you and they've probably seen the same problem before.
-5. If you're not using a managed WordPress hosting service, try searching for the error message using your favourite search engine.
+5. If you're not using a managed WordPress hosting service, try searching for the error message using your favourite search engine or on the support forums of your web host.
 6. If you cannot diagnose the problem, post the error message in a new thread on the main wordpress.org support forums where hopefully a volunteer can assist you.
 
 ## Common errors
