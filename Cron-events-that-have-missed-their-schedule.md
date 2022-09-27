@@ -7,7 +7,7 @@ The WP Crontrol plugin does _not_ alter the way that WordPress core runs cron ev
 * Low traffic websites may not trigger the event runner often enough
 * A fatal error caused by a plugin or theme may break the event runner
 * A plugin or theme may intentionally or unintentionally break the event runner
-* BasicAuth, a firewall, or other access restrictions may block the event runner
+* BasicAuth, a firewall, password protection, or other access restrictions may block the event runner
 * A problem with your web hosting or web server may break the event runner
 * The `DISABLE_WP_CRON` configuration constant is set but no alternative cron runner has been put in place
 * Long-running events may temporarily block the event runner
