@@ -31,7 +31,7 @@ This means there's a problem with your HTTPS configuration. Your server cannot s
 
 ### Unexpected HTTP response code: 401 or 403
 
-This means an access control restriction such as BasicAuth, a firewall, a security or privacy plugin, or an `.htaccess` rule is preventing your server from accessing `wp-cron.php`.
+This means an access control restriction such as BasicAuth, a firewall, a security or privacy plugin, some form of password protection, or an `.htaccess` rule is preventing your server from accessing `wp-cron.php`.
 
 ### Unexpected HTTP response code: 404
 
