@@ -2,7 +2,7 @@ If you're seeing an error message saying **PHP default timezone is not set to UT
 
 ## Why is this a problem?
 
-The default timezone used by PHP should not be changed even when a non-UTC timezone is selected on the General Settings screen in WordPress. Doing so can cause timezone offset calculations in WordPress, plugins, and themes to be doubled up or cancelled out. On a Multisite installation with sites that are configured with different timezones, the effects will be even more varied.
+The default timezone used by PHP should not be changed even when a non-UTC timezone is selected on the General Settings screen in WordPress. Doing so can cause timezone offset calculations in WordPress, plugins, and themes to be doubled up or cancelled out.
 
 WP Crontrol highlights this problem because it can cause:
 
