@@ -44,11 +44,15 @@ If you need to process a large number of cron events, your events are long-runni
 
 * [Cavalcade](https://github.com/humanmade/Cavalcade)
 * [Cron Control](https://github.com/Automattic/Cron-Control)
-* [Action Scheduler](https://actionscheduler.org/)
 
 ## Background processing
 
-If you're using WP-Cron events for background processing but need an alternative approach that doesn't use WP-Cron, try one of these libraries:
+If you need to perform long-running actions in a background process, try one of these:
+
+* [Action Scheduler](https://actionscheduler.org/)
+* [WP Queued Jobs](https://github.com/SebKay/wp-queued-jobs)
+
+If you need an approach that doesn't use WP-Cron, try one of these:
 
 * [WP Background Processing](https://github.com/deliciousbrains/wp-background-processing)
 * [TLC Transients](https://github.com/markjaquith/WP-TLC-Transients)
