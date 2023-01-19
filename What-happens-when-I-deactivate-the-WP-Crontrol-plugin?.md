@@ -15,7 +15,7 @@ If you've created a custom cron schedule from the Settings -> Cron Schedules scr
 Any cron event which uses a custom schedule will:
 
 * Run at its next scheduled time as normal
-* Will _not_ subsequently get rescheduled and will disappear
+* _Not_ subsequently get rescheduled and will disappear
 
 ## Edits to events
 
