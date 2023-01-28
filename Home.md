@@ -12,3 +12,4 @@ Welcome to the WP Crontrol wiki.
 ## More Help
 
 * [Frequently Asked Questions](https://wordpress.org/plugins/wp-crontrol/faq/)
+* [wordpress.org developer documentation for WP-Cron](https://developer.wordpress.org/plugins/cron/)
