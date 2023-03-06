@@ -38,6 +38,13 @@ There's no single solution to this problem. Your best approach is to:
 * [**Altis**](https://www.altis-dxp.com/): No need to do anything, [cron is handled by Cavalcade](https://www.altis-dxp.com/how-wordpress-and-altis-handle-scheduled-tasks-with-wp-cron/)
 * [**WordPress.com VIP**](https://wpvip.com/): No need to do anything, [cron is handled by Cron Control](https://docs.wpvip.com/technical-references/tools-for-site-management/cron-control/)
 
+## Running cron events via WP-CLI
+
+If you have access to [WP-CLI](https://wp-cli.org/) and Crontab on your server, you can set up a real schedule in Crontab and use it to run all pending WP-Cron events via WP-CLI. Here are some articles on this topic:
+
+* [Better wp-cron using linux's crontab](https://easyengine.io/tutorials/wordpress/wp-cron-crontab/)
+* [How to run WordPress cron with WP CLI via crontab](https://silicondales.com/tutorials/linux/how-to-run-wordpress-cron-with-wp-cli-via-crontab-on-cloudways/)
+
 ## WP-Cron at scale
 
 If you need to process a large number of cron events, your events are long-running, you need parallel processing, or you require high reliability for your cron events, you should consider one of the following:
