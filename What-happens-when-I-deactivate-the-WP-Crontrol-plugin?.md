@@ -12,10 +12,9 @@ If you've created a PHP cron event with WP Crontrol, these events will remain in
 
 If you've created a custom cron schedule from the Settings -> Cron Schedules screen, these schedules will no longer be available for use by cron events on your site because they get added by WP Crontrol.
 
-Any cron event which uses a custom schedule will:
+Any cron event which uses a custom schedule will run at its next scheduled time as normal but will _not_ subsequently get rescheduled and will disappear.
 
-* Run at its next scheduled time as normal
-* _Not_ subsequently get rescheduled and will disappear
+If you reactivate WP Crontrol, your custom schedules will become available for use again.
 
 ## Edits to events
 
