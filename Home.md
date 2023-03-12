@@ -9,6 +9,7 @@ Welcome to the WP Crontrol wiki.
 * [[What happens when I deactivate the WP Crontrol plugin?]]
 * [[PHP default timezone is not set to UTC]]
 * [[This interval is less than the WP_CRON_LOCK_TIMEOUT constant]]
+* [[Privacy statement]]
 
 ## More Help
 
