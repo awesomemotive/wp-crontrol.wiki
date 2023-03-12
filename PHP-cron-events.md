@@ -1,0 +1,17 @@
+## Which users can manage PHP cron events?
+
+Only users with the `edit_files` capability can manage PHP cron events in WP Crontrol. If a user does not have the capability to edit files on your site -- for example via the Plugin Editor or Theme Editor menus in the WordPress admin area -- then they cannot add or edit a PHP cron event.
+
+By default only Administrators have this capability, and with Multisite enabled only Super Admins have this capability.
+
+If file editing has been disabled via [the `DISALLOW_FILE_MODS` or `DISALLOW_FILE_EDIT` configuration constants in WordPress](https://developer.wordpress.org/apis/wp-config-php/#disable-the-plugin-and-theme-file-editor) then adding or editing a PHP cron event will not be permitted.
+
+## Is this feature dangerous?
+
+The user capability required to create and execute PHP code via WP Crontrol exactly matches that which is required to edit PHP files in a standard WordPress installation. Therefore, the user access level required to execute arbitrary PHP code does not change with WP Crontrol activated.
+
+If you wish to prevent PHP cron events from being added or edited on your site then you can [add the `DISALLOW_FILE_EDIT` configuration constant to your `wp-config.php` file](https://developer.wordpress.org/apis/wp-config-php/#disable-the-plugin-and-theme-file-editor).
+
+## How do I create a new PHP cron event?
+
+In the Tools → Cron Events admin panel, click on "Add New". In the form that appears, select "PHP Cron Event" and enter the schedule and next run time. In the "Hook code" area, enter the PHP code that should be run when your cron event is executed. Don't include the PHP opening tag (`<?php`).
