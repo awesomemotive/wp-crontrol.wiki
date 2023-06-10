@@ -1,10 +1,10 @@
 ## Which users can manage PHP cron events?
 
-Only users with the `edit_files` capability can manage PHP cron events in WP Crontrol. If a user does not have the capability to edit files on your site -- for example via the Plugin Editor or Theme Editor menus in the WordPress admin area -- then they cannot add or edit a PHP cron event.
+Only users with the `edit_files` capability can manage PHP cron events in WP Crontrol. If a user does not have the capability to edit files in the WordPress admin area -- i.e. via the Plugin Editor or Theme Editor menu -- then they cannot add, edit, or delete a PHP cron event.
 
 By default only Administrators have this capability, and with Multisite enabled only Super Admins have this capability.
 
-If file editing has been disabled via [the `DISALLOW_FILE_MODS` or `DISALLOW_FILE_EDIT` configuration constants in WordPress](https://developer.wordpress.org/apis/wp-config-php/#disable-the-plugin-and-theme-file-editor) then adding or editing a PHP cron event will not be permitted.
+If file editing has been disabled via [the `DISALLOW_FILE_MODS` or `DISALLOW_FILE_EDIT` configuration constants in WordPress](https://developer.wordpress.org/apis/wp-config-php/#disable-the-plugin-and-theme-file-editor) then adding, editing, or deleting a PHP cron event will not be permitted.
 
 ## Is this feature dangerous?
 
