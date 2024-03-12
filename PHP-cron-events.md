@@ -18,7 +18,7 @@ In the Tools → Cron Events admin panel, click on "Add New". In the form that a
 
 ## Can I "lock" a PHP cron event so that other users cannot edit it?
 
-Yes. You can create or edit a PHP cron event, save it, and then set the `DISALLOW_FILE_EDIT` constant to true (as documented above) to prevent further changes to the event from the Cron Events admin panel. The event will continue to run at its scheduled times as expected.
+Yes. You can create or edit a PHP cron event, save it, and then set the `DISALLOW_FILE_EDIT` constant to true (as documented above) to prevent further changes to the event from the Cron Events admin panel. The event will continue to run at its scheduled interval as expected.
 
 If you need to edit the event in the future, you can temporarily remove the `DISALLOW_FILE_EDIT` constant, make your required changes to the event, and then restore the constant to re-lock it.
 
