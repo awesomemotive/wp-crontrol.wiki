@@ -16,6 +16,12 @@ If you wish to prevent PHP cron events from being added or edited on your site t
 
 In the Tools → Cron Events admin panel, click on "Add New". In the form that appears, select "PHP Cron Event" and enter the schedule and next run time. In the "Hook code" area, enter the PHP code that should be run when your cron event is executed. Don't include the PHP opening tag (`<?php`).
 
+## Can I "lock" a PHP cron event so that other users cannot edit it?
+
+Yes. You can create or edit a PHP cron event, save it, and then set the `DISALLOW_FILE_EDIT` constant to true (as documented above) to prevent further changes to the event from the Cron Events admin panel. The event will continue to run at its scheduled times as expected.
+
+If you need to edit the event in the future, you can temporarily remove the `DISALLOW_FILE_EDIT` constant, make your required changes to the event, and then restore the constant to re-lock it.
+
 ## How can I create a cron event that requests a URL?
 
 From the Tools → Cron Events → Add New screen, create a PHP cron event that includes PHP that fetches the URL using the WordPress HTTP API. For example:
