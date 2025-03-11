@@ -13,4 +13,3 @@
 ## More Help
 
 * [Frequently Asked Questions](https://wordpress.org/plugins/wp-crontrol/faq/)
-* [WordPress.org developer documentation for WP-Cron](https://developer.wordpress.org/plugins/cron/)
